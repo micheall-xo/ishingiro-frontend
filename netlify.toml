@@ -1,0 +1,11 @@
+[build]
+  command = "npm --workspace apps/mobile run build:web"
+  publish = "apps/mobile/dist"
+
+[build.environment]
+  EXPO_PUBLIC_API_URL = "https://ishingiro-backend.onrender.com/api"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
